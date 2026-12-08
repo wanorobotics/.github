@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://wanorobotics.com"><img src="https://img.shields.io/badge/site-wanorobotics.com-a78bfa?style=flat-square&labelColor=272042" alt="Site: wanorobotics.com"></a>
+  <a href="https://wanorobotics.com"><img src="https://img.shields.io/badge/site-wanorobotics.com-7a92ff?style=flat-square&labelColor=181f48" alt="Site: wanorobotics.com"></a>
   <a href="https://github.com/wanorobotics/wano-bot"><img src="https://img.shields.io/badge/wano--bot-open%20source-b9d51e?style=flat-square&labelColor=2c3311" alt="wano-bot: open source"></a>
   <a href="https://wanorobotics.com/#waitlist"><img src="https://img.shields.io/badge/studio-waitlist-7a92ff?style=flat-square&labelColor=181f48" alt="Studio: waitlist"></a>
 </p>
