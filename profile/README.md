@@ -19,7 +19,7 @@ Wano Robotics builds the tools to teach a robot a task: describe it, train it in
 | [**Wano Board**](https://github.com/wanorobotics/wano-board) | Watch your robot think. Take over in one click. | Coming soon |
 | [**Wano Bot**](https://github.com/wanorobotics/wano-bot) | An open-source two-armed mobile robot with a lifting column and parts you can print on a home 3D printer. | **Beta, open source** |
 | [**Wano Studio**](https://wanorobotics.com) | Synthetic data that doesn't cheat. Teach your robot. Simply. | Waitlist |
-| [**Wano Capture**](https://github.com/wanorobotics/wano-capture) | An iPhone and iPad app: scan an object and send it to your Wano project. | Coming soon |
+| [**Wano Capture**](https://github.com/wanorobotics/wano-capture) | An iPhone and iPad app: scan a room and send it to your Wano project. | Coming soon |
 
 Wano Bot is open source today; Framework, CLI and Board will be open source at release. Studio and Capture are Wano apps.
 
