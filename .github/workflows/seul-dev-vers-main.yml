@@ -1,0 +1,30 @@
+# Règle de l'organisation (Saad, 21/12/2026) : seule la branche `dev` peut entrer dans `main`.
+# Ce contrôle est rendu obligatoire sur `main` de tous les dépôts par la règle d'organisation
+# « Seul dev entre dans main ». Il échoue si la PR vers `main` ne vient pas de `dev` du même dépôt.
+name: Seul dev entre dans main
+
+on:
+  pull_request:
+    types: [opened, reopened, synchronize, edited]
+  merge_group:
+
+permissions: {}
+
+jobs:
+  source:
+    name: La PR vers main vient de dev
+    runs-on: ubuntu-latest
+    steps:
+      - name: Vérifier la branche source
+        env:
+          BASE: ${{ github.base_ref }}
+          HEAD: ${{ github.head_ref }}
+          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+          REPO: ${{ github.repository }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" = "merge_group" ]; then echo "File de fusion : déjà contrôlée à l'entrée de la PR."; exit 0; fi
+          if [ "$BASE" != "main" ]; then echo "PR vers $BASE : pas concernée."; exit 0; fi
+          if [ "$HEAD" = "dev" ] && [ "$HEAD_REPO" = "$REPO" ]; then echo "PR dev → main : autorisée."; exit 0; fi
+          echo "::error::Seule la branche dev de ce dépôt peut ouvrir une PR vers main (reçu : $HEAD_REPO:$HEAD). Fusionnez d'abord dans dev, puis ouvrez dev → main."
+          exit 1
